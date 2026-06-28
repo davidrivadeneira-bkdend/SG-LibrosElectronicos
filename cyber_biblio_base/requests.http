@@ -1,0 +1,64 @@
+### LISTAR TODOS LOS LIBROS
+GET http://localhost:8081/libros
+
+### OBTENER LIBRO POR ID
+GET http://localhost:8081/libros/id?id=18
+
+### CREAR LIBRO
+POST http://localhost:8081/libros/crear
+Content-Type: application/json
+
+{
+  "titulo": "Docker para Desarrolladores",
+  "autor": "Nigel Poulton",
+  "isbn": "9781800565139",
+  "anio_publicacion": 2024,
+  "tamano_mb": 14.2,
+  "disponible": true,
+  "categoria_id": 1
+}
+
+### ACTUALIZAR LIBRO
+PUT http://localhost:8081/libros/actualizar?id=1
+Content-Type: application/json
+
+{
+  "titulo": "Learning Go - Segunda Edicion",
+  "autor": "Jon Bodner",
+  "isbn": "9781098139298",
+  "anio_publicacion": 2024,
+  "tamano_mb": 13.5,
+  "disponible": true,
+  "categoria_id": 1
+}
+
+### ELIMINAR LIBRO
+DELETE http://localhost:8081/libros/eliminar?id=21
+
+### LIBROS DISPONIBLES
+GET http://localhost:8081/libros/disponibles
+
+### LIBROS DE PROGRAMACION
+### categoria_id = 1
+GET http://localhost:8081/libros/categoria?id=1
+
+### LIBROS DE BASES DE DATOS
+### categoria_id = 2
+GET http://localhost:8081/libros/categoria?id=2
+
+### LIBROS DE REDES
+### categoria_id = 3
+GET http://localhost:8081/libros/categoria?id=3
+
+### LIBROS DE CIBERSEGURIDAD
+### categoria_id = 4
+GET http://localhost:8081/libros/categoria?id=4
+
+### LIBROS DE INTELIGENCIA ARTIFICIAL
+GET http://localhost:8081/libros/categoria?id=5
+
+### BUSCAR LIBRO POR ISBN
+GET http://localhost:8081/libros/isbn?isbn=9780133594140
+
+### LISTAR CATEGORIAS
+GET http://localhost:8081/categoriasros/categoria?id=2
